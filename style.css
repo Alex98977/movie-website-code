@@ -1,0 +1,216 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    white-space: nowrap;
+
+
+
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+}
+
+.photo1 {
+    height: 300px;
+    width: 250px;
+    border: 5px;
+    border-radius: 5px;
+    border-color: white;
+
+}
+
+#anand {
+    position: fixed;
+    height: 50px;
+    width: 100%;
+    background-color: lawngreen;
+    z-index: 5;
+    background-color: rgb(3, 3, 24);
+    display: block;
+
+}
+
+.topsetting {
+    display: inline;
+    position: fixed;
+    color: red;
+    top: 18px;
+    padding-left: 10px;
+}
+
+.link {
+    text-decoration: none;
+    color: red;
+}
+
+.link:hover {
+    color: blue;
+}
+
+#home {
+    left: 200px;
+}
+
+#movies {
+    left: 300px;
+}
+
+#anime {
+    left: 400px;
+}
+
+#series {
+    left: 500px;
+}
+
+#comingsoon {
+    left: 600px;
+}
+
+#search {
+    right: 100px;
+    top: 12px;
+    border: 5px;
+    width: 300px;
+    height: 28px;
+    padding: 8px;
+    border-radius: 10px;
+    border-color: rgb(65, 49, 49);
+    color: black;
+}
+
+#moviea {
+    top: 70px;
+    left: 40px;
+    position: relative;
+    color: white;
+}
+
+#animea {
+    top: 85px;
+    left: 40px;
+    position: relative;
+    color: white;
+}
+
+#seriesa {
+    top: 103px;
+    left: 40px;
+    position: relative;
+    color: white;
+}
+
+#moviephoto {
+    top: 71px;
+    position: relative;
+}
+
+#animephoto {
+    top: 88px;
+    position: relative;
+
+}
+
+#seriesphoto {
+    top: 105px;
+    position: relative;
+
+}
+
+
+
+#company {
+    top: 200px;
+    color: aliceblue;
+    display: inline;
+    left: 60px;
+    position: relative;
+    font-family: sans-serif;
+}
+
+#companya {
+
+    top: 240px;
+    color: aliceblue;
+    display: inline;
+    position: relative;
+
+
+}
+
+
+#about {
+    top: 200px;
+    color: aliceblue;
+    display: inline;
+    left: 300px;
+    position: relative;
+    font-family: sans-serif;
+}
+
+#abouta {
+
+    top: 240px;
+    color: aliceblue;
+    display: inline;
+    left: 240px;
+    position: relative;
+
+}
+
+#contact {
+    top: 200px;
+    color: aliceblue;
+    display: inline;
+    left: 500px;
+    position: relative;
+    font-family: sans-serif;
+}
+
+#contactaa {
+    top: 240px;
+    color: aliceblue;
+    display: inline;
+    left: 425px;
+    position: relative;
+}
+
+#contactaaa {
+    top: 270px;
+    color: aliceblue;
+    display: inline;
+    left: 310px;
+    position: relative;
+}
+
+#help {
+    top: 200px;
+    color: aliceblue;
+    display: inline;
+    left: 600px;
+    position: relative;
+    font-family: sans-serif;
+
+
+}
+
+#helpa {
+    top: 240px;
+    color: aliceblue;
+    display: inline;
+    left: 555px;
+    position: relative;
+}
+
+#hight {
+    height: 50px;
+    width: 100%;
+}
+
+hr {
+    top: 150px;
+    position: relative;
+}
